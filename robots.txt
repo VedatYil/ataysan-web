@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vedatyil.github.io/ataysan-web/sitemap.xml
